@@ -2,7 +2,7 @@
 
 **Question of the week (from the operations manager):** _How would I know whether to trust a forecast before using it?_
 
-**Canvas focus:** blocks 4 and 8 (Success, Checks) · **Skills:** `data-checks`, `/review-results`, `/to-experiments`, `/implement-experiment`
+**Canvas focus:** blocks 4, 8 and 9 (Success, Checks, Experiments) · **Skills:** `data-checks`, `/review-results`, `/to-experiments`, `/implement-experiment`
 
 ### This week you will ...
 
@@ -10,11 +10,29 @@
 * describe the machine learning procedure: training, validation and test data, parameters and hyperparameters,
 * split time series data without leakage, and verify agent-generated analysis code with explicit checks instead of reading every line.
 
+### In the session ...
+
+#### 1. Features and video check
+
+* [x] **One line per team:** has each of you chosen one feature (block 6 of `CANVAS.md`, who builds which in `DECISIONS.md`)? Then the quiz on last week.
+
+#### 2. Review lab: find the planted errors
+
+* [x] **Open the notebook** [`review_lab_first_forecast.ipynb`](https://github.com/opencampus-sh/intro-to-data-science-and-ml/blob/main/05_time_series/review_lab_first_forecast.ipynb) in the course resources folder (_Sync Changes_ there first). An agent wrote it; it runs and reports a score.
+* [x] **Find what is wrong** with the checklist from the session, then ask your agent to review the notebook with `/review-results` (in Codex: `$review-results`) and compare: what did it catch, what did it miss?
+* [x] **Write one check per problem** you found.
+
+#### 3. Plan your experiments
+
+* [x] **The driver runs `/to-experiments`** (in Codex: `$to-experiments`); the team approves the cards; the driver commits and syncs. Card 1 is the end-to-end baseline.
+* [x] **Decide your split first:** we recommend validating on the last year before the test year (01.08.2017 – 31.07.2018) and training on everything before it. Record your split in `DECISIONS.md`.
+
 ### Until next session you should ...
 
-* [x] **Download the Kaggle test dataset** and merge it with your data. The test year has no sales, so a model for the submission cannot use lagged sales; models with lags are evaluated on your validation data only.<br>
-* [x] **Build experiment card 1, the end-to-end baseline,** with `/implement-experiment`: watch the new checks go red before they go green, and read the log entry it writes. Commit only what passes the checks.<br>
-* [x] **Watch the videos and do the readings** listed below (≈ 68 minutes).
+* [x] **Get the Kaggle test file.** Sign in to Kaggle, open the [course competition](https://www.kaggle.com/t/d832497c95d744de915ad9eb80ad9ed6), join it (accept the rules) and download the test file from the _Data_ tab. One person per team; keep it out of the public repository unless the competition rules allow it. Each test ID encodes date and product group (`YYMMDD` + group, see the [dataset documentation](https://github.com/opencampus-sh/intro-to-data-science-and-ml/blob/main/data/bakery/README.md)).
+* [x] **The driver builds card 1** with `/implement-experiment` (in Codex: `$implement-experiment`): a lag-free baseline (average per product group, weekday and month), evaluated on your validation year, plus a prediction file in the Kaggle format. The test year has no sales, so a model for the submission cannot use recent sales. Watch the new checks go red before they go green. One other member reads the log entry.
+  * Done when all checks are green, `experiments/LOG.md` has the entry, and the driver has committed and synced.
+* [x] **Watch the videos and do the readings** below (≈ 73 minutes). They prepare week 6 (baselines and linear regression); the session 6 video check covers them.
 
 **Example code:** [time series predictions](https://github.com/opencampus-sh/intro-to-data-science-and-ml/blob/main/05_time_series/time_series_predictions.ipynb).
 
@@ -40,7 +58,7 @@
 | **Total** | | **73** |
 
 {% hint style="info" %}
-**Deliverable for the data team:** a short paragraph in your README that explains to a technical reader how your data is split and which checks guarantee that the forecast is evaluated fairly.
+**Deliverable for the data team:** a short paragraph in your README (for example a section “Split and checks” under the data description) that explains to a technical reader how your data is split and which checks guarantee that the forecast is evaluated fairly.
 {% endhint %}
 
 **Estimated workload:** about 8.4 hours (session 1.75 h, videos and readings 1.7 h, tasks 5 h)
