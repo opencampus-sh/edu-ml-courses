@@ -24,6 +24,8 @@
 
 #### 3. Plan your experiments
 
+`/to-experiments` splits your analysis plan into **experiment cards**: one file per experiment in `issues/`, saying what to try, which checks prove it worked, and when it is done. **Card 1** is always the simplest complete run: data in, checks, a simple baseline, a prediction file out. Every later card changes one thing and has a number to beat.
+
 * [x] **The driver runs `/to-experiments`** (in Codex: `$to-experiments`); the team approves the cards; the driver commits and syncs. Card 1 is the end-to-end baseline.
 * [x] **Decide your split first:** we recommend validating on the last year before the test year (01.08.2017 – 31.07.2018) and training on everything before it. Record your split in `DECISIONS.md`.
 
