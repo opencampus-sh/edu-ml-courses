@@ -29,10 +29,16 @@
 * [x] **The driver runs `/to-experiments`** (in Codex: `$to-experiments`); the team approves the cards; the driver commits and syncs. Card 1 is the end-to-end baseline.
 * [x] **Decide your split first:** we recommend validating on the last year before the test year (01.08.2017 – 31.07.2018) and training on everything before it. Record your split in `DECISIONS.md`.
 
+**Slides:**
+
+<figure><img src="../../.gitbook/assets/intro-ds-week-05-slides-preview.png" alt="First slide of session 5" width="300"><figcaption><p><a href="../../.gitbook/assets/intro-ds-week-05-slides.pdf">Open the session 5 slides (PDF)</a></p></figcaption></figure>
+
 ### Until next session you should ...
 
-* [x] **Get the Kaggle test file.** Sign in to Kaggle, open the [course competition](https://www.kaggle.com/t/d832497c95d744de915ad9eb80ad9ed6), join it (accept the rules) and download the test file from the _Data_ tab. One person per team; keep it out of the public repository unless the competition rules allow it. Each test ID encodes date and product group (`YYMMDD` + group, see the [dataset documentation](https://github.com/opencampus-sh/intro-to-data-science-and-ml/blob/main/data/bakery/README.md)).
-* [x] **The driver builds card 1** with `/implement-experiment` (in Codex: `$implement-experiment`): a lag-free baseline (average per product group, weekday and month), evaluated on your validation year, plus a prediction file in the Kaggle format. The test year has no sales, so a model for the submission cannot use recent sales. Watch the new checks go red before they go green. One other member reads the log entry.
+* [x] **Get the Kaggle test file.** Sign in to Kaggle, open the [course competition](https://www.kaggle.com/t/d832497c95d744de915ad9eb80ad9ed6), join it (accept the rules) and download the test file from the _Data_ tab. Everyone needs it, since everyone runs card 1; keep it out of the public repository unless the competition rules allow it. Each test ID encodes date and product group (`YYMMDD` + group, see the [dataset documentation](https://github.com/opencampus-sh/intro-to-data-science-and-ml/blob/main/data/bakery/README.md)).
+* [x] **Everyone builds card 1 on their own laptop, without committing.** Sync first, then run `/implement-experiment` (in Codex: `$implement-experiment`): a lag-free baseline (average per product group, weekday and month), evaluated on your validation year, plus a prediction file in the Kaggle format. The test year has no sales, so a model for the submission cannot use recent sales. Watch the new checks go red before they go green, and read the log entry it writes.
+* [x] **Compare in one team call:** did everyone get the same checks and about the same validation score? Where you differ, find out why.
+* [x] **The driver commits the agreed version** and syncs. Everyone else first throws away their own run (_Source Control_ → _Discard All Changes_), then syncs.
   * Done when all checks are green, `experiments/LOG.md` has the entry, and the driver has committed and synced.
 * [x] **Watch the videos** below (≈ 71 minutes). They prepare week 6 (baselines and linear regression); the session 6 video check covers them. The first six videos show the naïve forecast as a baseline, a split by whole years and the error measures (MAE, MSE, RMSE, MAPE) on a made-up series; the others show linear regression. The videos' naïve forecast uses yesterday's value, so it works for next-day forecasts but not for the Kaggle year; that is why card 1 is lag-free, and you add the naïve forecast in week 6.
 
