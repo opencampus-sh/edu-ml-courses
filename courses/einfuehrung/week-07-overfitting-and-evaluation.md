@@ -21,6 +21,8 @@
 
 **Self-study:** lesson 6 of [Learn it in seven lessons](https://github.com/steffen74/agentic-data-science/blob/main/docs/lessons.md) covers `/review-results` and `diagnose-surprise`.
 
+**Videos for session 8**
+
 | Lesson / material | Source | Min |
 | --- | --- | --- |
 | [Welcome!](https://learn.deeplearning.ai/specializations/machine-learning/lesson/uyfti/welcome!) | Advanced Learning Algorithms, W1 | 2 |

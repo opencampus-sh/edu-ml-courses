@@ -20,6 +20,8 @@
 
 **Example code:** [data preparation for a neural network](https://github.com/opencampus-sh/intro-to-data-science-and-ml/blob/main/08_neural_networks/neural_net_data_preparation.ipynb), [estimating a neural network](https://github.com/opencampus-sh/intro-to-data-science-and-ml/blob/main/08_neural_networks/neural_net_estimation.ipynb) and [the same with dropout](https://github.com/opencampus-sh/intro-to-data-science-and-ml/blob/main/08_neural_networks/neural_net_estimation_with_dropout.ipynb).
 
+**Videos for session 9**
+
 | Lesson / material | Source | Min |
 | --- | --- | --- |
 | [Dropout layers](https://www.youtube.com/watch?v=ARq74QuavAo) | YouTube | 7 |

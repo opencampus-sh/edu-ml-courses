@@ -19,6 +19,8 @@
 
 **Example code:** [linear regression with statsmodels](https://github.com/opencampus-sh/intro-to-data-science-and-ml/blob/main/06_linear_regression/linear_regression_ols.ipynb) and [interaction effects](https://github.com/opencampus-sh/intro-to-data-science-and-ml/blob/main/06_linear_regression/interaction_effect.ipynb).
 
+**Videos for session 7**
+
 | Lesson / material | Source | Min |
 | --- | --- | --- |
 | [Cost function formula](https://learn.deeplearning.ai/specializations/machine-learning/lesson/qormh/cost-function-formula) | Supervised ML: Regression and Classification, W1 | 9 |
