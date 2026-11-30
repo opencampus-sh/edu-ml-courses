@@ -14,7 +14,7 @@
 
 #### 1. Features and video check
 
-* [x] **One line per team:** has each of you chosen one feature (block 6 of `CANVAS.md`, who builds which in `DECISIONS.md`)? Then the quiz on last week.
+* [x] **One line per team:** has each of you chosen one feature (block 6 of `CANVAS.md`, who builds which in `DECISIONS.md`), and is your analysis plan from `/to-analysis-plan` committed in `issues/`? You need the plan later today. Then the quiz on last week.
 
 #### 2. Review lab: find the planted errors
 
