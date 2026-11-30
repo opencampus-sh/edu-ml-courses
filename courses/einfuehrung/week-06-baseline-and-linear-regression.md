@@ -1,18 +1,18 @@
 # Week 6 – Baseline Models and Linear Regression
 
-**Question of the week (from the operations manager):** _How much better than “same as last week” can we predict sales?_
+**Question of the week (from the operations manager):** _How much better than “the usual for this weekday and month” can we predict sales?_
 
 **Canvas focus:** blocks 4 and 9 (Success, Experiments) · **Skills:** `/implement-experiment`, `/review-results`, `/to-memo`
 
 ### This week you will ...
 
-* explain why every model needs a baseline, and implement a naïve forecast,
+* explain why every model needs a baseline, and how the naïve forecast from the videos relates to your lag-free baseline,
 * interpret a linear model and its cost functions (MAE, MSE),
 * explain a model to a non-technical audience without overstating causal claims.
 
 ### Until next session you should ...
 
-* [x] **Keep two baselines:** “same weekday last week” for the realistic next-day forecast, evaluated on your validation data, and a lag-free baseline (for example the average per product group, weekday and month) for the Kaggle submission, which covers a year without recent sales.<br>
+* [x] **Compare every model with your baseline,** the lag-free card 1 from week 5. Submit it to Kaggle as your first score.<br>
 * [x] **Add further variables,** each as its own experiment card, reviewed with `/review-results` before it is adopted. Find a linear model that maximises the adjusted R² on the training data.<br>
 * [x] **Document the linear model** in the baseline model folder of your team repository.<br>
 * [x] **Watch the videos** listed below (≈ 44 minutes): overfitting and regularization, training vs. validation error, and what a single neuron does.

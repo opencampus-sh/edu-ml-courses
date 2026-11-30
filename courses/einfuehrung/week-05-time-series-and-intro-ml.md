@@ -40,7 +40,7 @@
 * [x] **Compare in one team call:** did everyone get the same checks and about the same validation score? Where you differ, find out why.
 * [x] **The driver commits the agreed version** and syncs. Everyone else first throws away their own run (_Source Control_ → _Discard All Changes_), then syncs.
   * Done when all checks are green, `experiments/LOG.md` has the entry, and the driver has committed and synced.
-* [x] **Watch the videos** below (≈ 71 minutes). They prepare week 6 (baselines and linear regression); the session 6 video check covers them. The first six videos show the naïve forecast as a baseline, a split by whole years and the error measures (MAE, MSE, RMSE, MAPE) on a made-up series; the others show linear regression. The videos' naïve forecast uses yesterday's value, so it works for next-day forecasts but not for the Kaggle year; that is why card 1 is lag-free, and you add the naïve forecast in week 6.
+* [x] **Watch the videos** below (≈ 71 minutes). They prepare week 6 (baselines and linear regression); the session 6 video check covers them. The first six videos show the naïve forecast as a baseline, a split by whole years and the error measures (MAE, MSE, RMSE, MAPE) on a made-up series; the others show linear regression. The videos' naïve forecast uses yesterday's value, which works for tomorrow but not for the Kaggle year; that is why your baseline (card 1) is lag-free.
 
 **Example code:** [time series predictions](https://github.com/opencampus-sh/intro-to-data-science-and-ml/blob/main/05_time_series/time_series_predictions.ipynb).
 
