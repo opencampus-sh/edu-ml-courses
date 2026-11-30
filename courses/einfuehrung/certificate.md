@@ -7,7 +7,7 @@ All participants are expected to work towards a certificate of achievement or EC
 * [x] Attendance at at least 80 % of the sessions (you may miss at most two sessions).
 * [x] Completion of the weekly tasks.
 * [x] Presentation of your team project in the final session; every team member presents a part (see [week 10](week-10-presentation.md)).
-* [x] Project submitted and approved on [EduHub](https://edu.opencampus.sh), with a public GitHub repository to which all team members have contributed.
+* [x] Project submitted and approved on [EduHub](https://edu.opencampus.sh), with a public GitHub repository to which all team members have contributed relevant commits.
 
 #### Online attendance
 
@@ -41,7 +41,7 @@ Your GitHub repository is your project documentation. Your submission contains f
 
 | Item | Content |
 | --- | --- |
-| External link | Your public GitHub repository, complete as described in its READMEs and on the weekly pages. Every team member has contributed commits. |
+| External link | Your public GitHub repository, complete as described in its READMEs and on the weekly pages. Every team member has contributed relevant commits. |
 | Presentation (PDF, PPT/PPTX or ODP, max. 23 MB) | The slides of your final presentation. Add them to `4_Presentation` in your repository **and** upload them on EduHub. |
 | Cover image | A key visualization of your project, shown on the project tile. |
 | Tagline | Your team number, then your result in one line, as you would tell it to the operations manager, e.g. “Team 13: our forecast misses daily sales by about 15 %; …”. |
