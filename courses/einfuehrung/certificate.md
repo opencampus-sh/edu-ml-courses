@@ -44,7 +44,7 @@ Your GitHub repository is your project documentation. Your submission contains f
 | External link | Your public GitHub repository, complete as described in its READMEs and on the weekly pages. Every team member has contributed commits. |
 | Presentation (PDF, PPT/PPTX or ODP, max. 23 MB) | The slides of your final presentation. Add them to `4_Presentation` in your repository **and** upload them on EduHub. |
 | Cover image | A key visualization of your project, shown on the project tile. |
-| Tagline | One line on your project, for example your main finding or approach. |
-| Short description | In the description field: a few sentences on what is specific to your project (your additional data and variables, model choices, result). |
+| Tagline | Your result in one line, as you would tell it to the operations manager. |
+| Short description | In the description field: a few sentences on how you got there: what is specific to your approach (your additional data and variables, model choices, MAPE per product group). |
 
 The instruction you can download in the “My Project” panel describes these items in detail.
