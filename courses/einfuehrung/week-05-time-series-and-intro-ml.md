@@ -40,6 +40,8 @@
 
 **Self-study:** lesson 5 of [Learn it in seven lessons](https://github.com/steffen74/agentic-data-science/blob/main/docs/lessons.md) covers the end-to-end baseline.
 
+**Videos for session 6**
+
 | Lesson / material | Source | Min |
 | --- | --- | --- |
 | [Common patterns in time series](https://learn.deeplearning.ai/specializations/tensorflow-developer-professional-certificate/lesson/0kb7sq/common-patterns-in-time-series) | TensorFlow Developer, C4 W1 (time series) | 5 |
