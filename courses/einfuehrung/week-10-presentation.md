@@ -26,7 +26,7 @@ Prepare an **8 to 10-minute presentation** for the operations manager. Every tea
 
 * [x] **Upload your final Kaggle predictions** by 4 pm on the day of the last session.<br>
 * [x] **Complete the READMEs,** add the presentation to the repository, and set the repository to public.<br>
-* [x] **Submit the project on EduHub:** documentation file, presentation, link to the public GitHub repository and cover image. One team member clicks “Submit for review” on behalf of the team; all team members must be confirmed authors before that. Details: [Certificate and project submission](certificate.md#submitting-your-project).<br>
+* [x] **Submit the project on EduHub:** link to the public GitHub repository, presentation, cover image and a short description of what is specific to your project. One team member clicks “Submit for review” on behalf of the team; all team members must be confirmed authors before that. Details: [Certificate and project submission](certificate.md#submitting-your-project).<br>
 * [x] **Run `/ds-retro`** after the presentation: which one or two changes would have saved your team the most time?
 
 {% hint style="info" %}

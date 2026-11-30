@@ -37,15 +37,13 @@ Join requests are blocked once the submission deadline has passed, so make sure 
 
 When the checklist in the “My Project” panel is complete, **one team member** clicks “Submit for review” on behalf of the team. After that the project is read-only for the team. The instructors then approve it, send it back for revision, or reject it.
 
-Your submission contains four items:
+Your GitHub repository is your project documentation. Your submission contains four items:
 
 | Item | Content |
 | --- | --- |
-| Documentation (PDF, DOCX, ODT or ZIP, max. 23 MB) | Your project report, e.g. the main README exported as PDF: summary; team, roles and individual contributions; data sources and self-created variables; bar charts with confidence intervals; linear model (equation, adjusted R²); imputation method; neural network (architecture, loss curves, MAPE overall and per product group); worst fail and best improvement; a reflection, including how you used the coding agent and how you verified its results. |
-| Presentation (PDF, PPT/PPTX or ODP, max. 23 MB) | The slides of your final presentation. |
-| External link | Your public GitHub repository with data, documented code and READMEs. |
+| External link | Your public GitHub repository, complete as described in its READMEs and on the weekly pages. Every team member has contributed commits. |
+| Presentation (PDF, PPT/PPTX or ODP, max. 23 MB) | The slides of your final presentation. Add them to `4_Presentation` in your repository **and** upload them on EduHub. |
 | Cover image | A key visualization of your project, shown on the project tile. |
+| Short description | In the description field: a few sentences on what is specific to your project (your additional data and variables, model choices, result). |
 
-{% hint style="danger" %}
-Documentation and presentation can be downloaded publicly once uploaded. They must not contain passwords, API keys or personal data.
-{% endhint %}
+The instruction you can download in the “My Project” panel describes these items in detail.
