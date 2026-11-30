@@ -171,7 +171,7 @@ Your agent sets up the Python environment (`.venv`) the first time it runs code.
 
 * [x] **Complete your team project on EduHub** so that the instructor can confirm your team (see [Certificate and project submission](certificate.md#your-team-project-on-eduhub)).
 
-#### 5. Watch the other videos
+#### 5. Watch the other videos for session 4
 
 * [x] **Watch these videos** (≈ 54 minutes).
 

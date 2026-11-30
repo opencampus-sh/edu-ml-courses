@@ -124,7 +124,7 @@ The skills are installed per folder. In week 1 you installed them in your practi
 
 * [x] **Check on EduHub** that your team is confirmed and every member is listed as an author. If not, the first author accepts the requests (see [Certificate and project submission](certificate.md)); otherwise post in the Element course room.
 
-#### 6. Watch the other videos
+#### 6. Watch the other videos for session 5
 
 * [x] **Watch these videos and do the readings** (≈ 46 minutes).
 

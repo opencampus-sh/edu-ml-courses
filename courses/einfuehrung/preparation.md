@@ -74,7 +74,7 @@ A coding agent does more than a chat assistant: it reads the files in your proje
 If you start with a free plan, you can complete the preparation and the first weeks with it. We strongly recommend switching to a subscription by week 3 at the latest, when the team project starts. Prices are as of October 2026 and may change.
 {% endhint %}
 
-### Videos and materials
+### Videos for session 1
 
 **Working with a coding agent**
 

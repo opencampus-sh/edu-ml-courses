@@ -162,7 +162,7 @@ The canvas is a one-page plan for a data science question. Lessons 1 and 2 of [L
 **Deliverable for the operations manager:** a short answer of three or four sentences with one supporting number, a clear recommendation and what the data cannot tell. Write it in the last Markdown cell of your notebook and bring it to the next session; we discuss the answers in class.
 {% endhint %}
 
-#### 5. Watch the other videos
+#### 5. Watch the other videos for session 2
 
 * [x] **Watch these videos** (≈ 54 minutes) and post your questions about them in the Element course room by the day before the next session.
 

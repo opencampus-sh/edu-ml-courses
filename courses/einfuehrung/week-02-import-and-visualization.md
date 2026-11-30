@@ -106,7 +106,7 @@ Do not use `/to-memo` (`$to-memo` in Codex) yet: it only works with reviewed res
 **Deliverable for the operations manager:** `week-02-memo.md` in your practice repository: at most half a page, with one chart, an action title, a recommendation for production planning per weekday and how sure we can be. Bring it to the next session; we discuss the memos in class.
 {% endhint %}
 
-#### 4. Watch the other videos
+#### 4. Watch the other videos for session 3
 
 * [x] **Watch these videos** (≈ 47 minutes) and post your questions in the Element course room by the day before the next session.
 
