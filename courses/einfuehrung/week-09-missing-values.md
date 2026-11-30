@@ -15,7 +15,7 @@
 * [x] **Finalise imputation and model optimisation;** divide the work in your team between data optimisation and model optimisation.<br>
 * [x] **Upload the predictions** of your best model to Kaggle.<br>
 * [x] **Make your pipeline reproducible** with `/tidy-notebooks`: it must reproduce your results exactly.<br>
-* [x] **Complete the READMEs** and start filling in the “My Project” panel on EduHub: title, tagline, description, GitHub link, cover image.<br>
+* [x] **Complete the READMEs** and start filling in the “My Project” panel on EduHub: tagline (after your team number), description, GitHub link, cover image.<br>
 * [x] **Prepare the final presentation** (see [week 10](week-10-presentation.md)).<br>
 * [x] **Watch the video** listed below (12 minutes).
 

@@ -20,7 +20,7 @@ This week you form your **project team of three or four**. In the session, one d
 * [x] **Introduce yourselves.** First, one minute each: your name, what you do, what you want to get out of the project, and when you can meet.
 * [x] **Team number.** Online, your team number is the number of your breakout room. In the room, it is your table number with a leading 1 (table 3 → team 13). Add a short team name.
 * [x] **Team room and GitHub usernames.** One person creates your team room in Element and invites the others. Everyone posts their GitHub username there. No GitHub account yet? Create one now (see [Preparation](preparation.md)).
-* [x] **Team project on EduHub.** One person signs in on [EduHub](https://edu.opencampus.sh), opens the course page and clicks “Use this template” on the course’s project template there (not the GitHub template). The others request to join (see [Certificate and project submission](certificate.md#your-team-project-on-eduhub)).
+* [x] **Team project on EduHub.** One person signs in on [EduHub](https://edu.opencampus.sh), opens the course page and clicks “Use this template” on the course’s project template there (not the GitHub template). Enter your team number as the tagline, e.g. “Team 13”: all team projects have the same title. The others request to join (see [Certificate and project submission](certificate.md#your-team-project-on-eduhub)).
 * [x] **Choose the driver:** the person at the keyboard. The team works on the driver’s laptop with the driver’s agent, and everyone decides together; this week only the driver pushes. Choose someone whose agent works reliably (Claude Code or a paid plan are best).
 
 #### 2. Try Git on your laptop

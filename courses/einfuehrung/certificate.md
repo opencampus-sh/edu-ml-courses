@@ -23,7 +23,7 @@ From week 3 you work in a team of three or four. EduHub manages each team projec
 
 | Step | Who | What to do on EduHub | Week |
 | --- | --- | --- | --- |
-| Use the template | One team member | Sign in on [EduHub](https://edu.opencampus.sh), open the course page and click “Use this template” on the course’s project template there (not the GitHub template). EduHub creates your team project with you as the first author. | 3 |
+| Use the template | One team member | Sign in on [EduHub](https://edu.opencampus.sh), open the course page and click “Use this template” on the course’s project template there (not the GitHub template). EduHub creates your team project with you as the first author. Enter your team number as the tagline (e.g. “Team 13”): all projects share the template’s title. | 3 |
 | Join | Other team members | Click “Request to join” on your team’s project. The first author accepts the requests via “Manage requests”. | 3 |
 | Request review | First author | Once all requests are decided, switch off “Accepting participants” and click “Request review”. | 3 |
 | Team confirmed | Instructor | Confirms your team. From now on the team is fixed. | 3–4 |
@@ -44,7 +44,7 @@ Your GitHub repository is your project documentation. Your submission contains f
 | External link | Your public GitHub repository, complete as described in its READMEs and on the weekly pages. Every team member has contributed commits. |
 | Presentation (PDF, PPT/PPTX or ODP, max. 23 MB) | The slides of your final presentation. Add them to `4_Presentation` in your repository **and** upload them on EduHub. |
 | Cover image | A key visualization of your project, shown on the project tile. |
-| Tagline | Your result in one line, as you would tell it to the operations manager. |
+| Tagline | Your team number, then your result in one line, as you would tell it to the operations manager, e.g. “Team 13: our forecast misses daily sales by about 15 %; …”. |
 | Short description | In the description field: a few sentences on how you got there: what is specific to your approach (your additional data and variables, model choices, MAPE per product group). |
 
 The instruction you can download in the “My Project” panel describes these items in detail.
