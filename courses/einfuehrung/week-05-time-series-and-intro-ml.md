@@ -34,7 +34,7 @@
 * [x] **Get the Kaggle test file.** Sign in to Kaggle, open the [course competition](https://www.kaggle.com/t/d832497c95d744de915ad9eb80ad9ed6), join it (accept the rules) and download the test file from the _Data_ tab. One person per team; keep it out of the public repository unless the competition rules allow it. Each test ID encodes date and product group (`YYMMDD` + group, see the [dataset documentation](https://github.com/opencampus-sh/intro-to-data-science-and-ml/blob/main/data/bakery/README.md)).
 * [x] **The driver builds card 1** with `/implement-experiment` (in Codex: `$implement-experiment`): a lag-free baseline (average per product group, weekday and month), evaluated on your validation year, plus a prediction file in the Kaggle format. The test year has no sales, so a model for the submission cannot use recent sales. Watch the new checks go red before they go green. One other member reads the log entry.
   * Done when all checks are green, `experiments/LOG.md` has the entry, and the driver has committed and synced.
-* [x] **Watch the videos and do the readings** below (≈ 73 minutes). They prepare week 6 (baselines and linear regression); the session 6 video check covers them.
+* [x] **Watch the videos** below (≈ 71 minutes). They prepare week 6 (baselines and linear regression); the session 6 video check covers them. The first six videos show the naïve forecast as a baseline, a split by whole years and the error measures (MAE, MSE, RMSE, MAPE) on a made-up series; the others show linear regression.
 
 **Example code:** [time series predictions](https://github.com/opencampus-sh/intro-to-data-science-and-ml/blob/main/05_time_series/time_series_predictions.ipynb).
 
@@ -42,6 +42,12 @@
 
 | Lesson / material | Source | Min |
 | --- | --- | --- |
+| [Common patterns in time series](https://learn.deeplearning.ai/specializations/tensorflow-developer-professional-certificate/lesson/0kb7sq/common-patterns-in-time-series) | TensorFlow Developer, C4 W1 (time series) | 5 |
+| [Train, validation and test sets](https://learn.deeplearning.ai/specializations/tensorflow-developer-professional-certificate/lesson/bvuck2/train%2C-validation-and-test-sets) | TensorFlow Developer, C4 W1 (time series) | 3 |
+| [Metrics for evaluating performance](https://learn.deeplearning.ai/specializations/tensorflow-developer-professional-certificate/lesson/gymz4m/metrics-for-evaluating-performance) | TensorFlow Developer, C4 W1 (time series) | 2 |
+| [Moving average and differencing](https://learn.deeplearning.ai/specializations/tensorflow-developer-professional-certificate/lesson/k2v9hq/moving-average-and-differencing) | TensorFlow Developer, C4 W1 (time series) | 3 |
+| [Trailing versus centered windows](https://learn.deeplearning.ai/specializations/tensorflow-developer-professional-certificate/lesson/2ftili/trailing-versus-centered-windows) | TensorFlow Developer, C4 W1 (time series) | 1 |
+| [Forecasting](https://learn.deeplearning.ai/specializations/tensorflow-developer-professional-certificate/lesson/uz3dv5/forecasting) | TensorFlow Developer, C4 W1 (time series) | 4 |
 | [What is linear regression?](https://learn.deeplearning.ai/specializations/data-analytics/lesson/d211v/what-is-linear-regression%3F) | Python for Data Analytics, M4 | 6 |
 | [Choosing an independent variable](https://learn.deeplearning.ai/specializations/data-analytics/lesson/iz6c1/choosing-an-independent-variable) | Python for Data Analytics, M4 | 3 |
 | [Training the model](https://learn.deeplearning.ai/specializations/data-analytics/lesson/qqstl/training-the-model) | Python for Data Analytics, M4 | 5 |
@@ -55,12 +61,12 @@
 | [Evaluating your model](https://learn.deeplearning.ai/specializations/data-analytics/lesson/f3dsf/evaluating-your-model) | Python for Data Analytics, M4 | 5 |
 | [LLMs for model iteration](https://learn.deeplearning.ai/specializations/data-analytics/lesson/y4eqr/llms-for-model-iteration) | Python for Data Analytics, M4 | 6 |
 | [The linear regression process](https://learn.deeplearning.ai/specializations/data-analytics/lesson/mcybm/the-linear-regression-process) | Python for Data Analytics, M4 | 2 |
-| [Nonlinear transformations](https://learn.deeplearning.ai/specializations/data-analytics/lesson/ohxav/nonlinear-transformations) (reading) | Python for Data Analytics, M4 | 10 |
-| [Interaction features](https://learn.deeplearning.ai/specializations/data-analytics/lesson/xuh1n/interaction-features) (reading) | Python for Data Analytics, M4 | 10 |
-| **Total** | | **73** |
+| **Total** | | **71** |
 
 {% hint style="info" %}
 **Deliverable for the data team:** a short paragraph in your README (for example a section “Split and checks” under the data description) that explains to a technical reader how your data is split and which checks guarantee that the forecast is evaluated fairly.
 {% endhint %}
 
-**Estimated workload:** about 8.4 hours (session 1.75 h, videos and readings 1.7 h, tasks 5 h)
+**Optional:** the readings [Nonlinear transformations](https://learn.deeplearning.ai/specializations/data-analytics/lesson/ohxav/nonlinear-transformations) and [Interaction features](https://learn.deeplearning.ai/specializations/data-analytics/lesson/xuh1n/interaction-features) (Python for Data Analytics, M4, 10 minutes each).
+
+**Estimated workload:** about 8.5 hours (session 1.75 h, videos 1.8 h, tasks 5 h)
