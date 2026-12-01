@@ -18,8 +18,9 @@
 
 #### 2. Review lab: find the planted errors
 
-* [x] **Open the notebook** [`review_lab_first_forecast.ipynb`](https://github.com/opencampus-sh/intro-to-data-science-and-ml/blob/main/05_time_series/review_lab_first_forecast.ipynb) in the course resources folder (_Sync Changes_ there first). An agent wrote it; it runs and reports a score.
-* [x] **Find what is wrong** with the checklist from the session, then ask your agent to review the notebook with `/review-results` (in Codex: `$review-results`) and compare: what did it catch, what did it rank differently, is anything in its review wrong?
+* [x] **Team review on one computer:** the driver opens [`review_lab_first_forecast.ipynb`](https://github.com/opencampus-sh/intro-to-data-science-and-ml/blob/main/05_time_series/review_lab_first_forecast.ipynb) in the course resources folder (_Sync Changes_ there first) and shares the screen. An agent wrote it; it runs and reports a score. Work through the checklist from the session and add cells that check, for example row counts or dates; your agent may write them.
+* [x] **Agent review on another computer:** meanwhile, someone else opens the unchanged notebook, starts a new agent session and runs `/review-results` (in Codex: `$review-results`). Read its review only after your own.
+* [x] **Compare:** what did the agent catch, what did it rank differently, is anything in its review wrong?
 * [x] **Write one check per problem** you found.
 
 #### 3. Plan your experiments
