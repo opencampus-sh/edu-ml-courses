@@ -19,7 +19,7 @@
 #### 2. Review lab: find the planted errors
 
 * [x] **Team review on one computer:** the driver opens [`review_lab_first_forecast.ipynb`](https://github.com/opencampus-sh/intro-to-data-science-and-ml/blob/main/05_time_series/review_lab_first_forecast.ipynb) in the course resources folder (_Sync Changes_ there first) and shares the screen. An agent wrote it; it runs and reports a score. Work through the checklist from the session and add cells that check, for example row counts or dates; your agent may write them.
-* [x] **Agent review on another computer:** meanwhile, someone else opens the unchanged notebook, starts a new agent session and runs `/review-results` (in Codex: `$review-results`). Read its review only after your own.
+* [x] **Then the agent review on another computer:** someone else opens the unchanged notebook, starts a new agent session, runs `/review-results` (in Codex: `$review-results`) and shares the screen.
 * [x] **Compare:** what did the agent catch, what did it rank differently, is anything in its review wrong?
 * [x] **Write one check per problem** you found.
 
