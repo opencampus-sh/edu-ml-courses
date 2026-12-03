@@ -115,7 +115,7 @@ The skills are installed per folder. In week 1 you installed them in your practi
 
 #### 4. Find out what the competition fixes
 
-* [x] **Create a [Kaggle](https://www.kaggle.com/) account** and open the [course competition](https://www.kaggle.com/t/d832497c95d744de915ad9eb80ad9ed6).
+* [x] **Create a [Kaggle](https://www.kaggle.com/) account** and open the [course competition](https://www.kaggle.com/competitions/bakery-sales-prediction-winter-2026-27).
 * [x] **Tell your agent the rules.** One person records in the _Data_ section of `AGENTS.md`, which the agent reads at the start of every session: the test period, the metric, the submission format (one prediction per ID of the test file) and the product groups. Commit and sync.
 * [x] **Think about it:** why is the forecast period a whole year, not a day or a week? And what does it mean for your features? Bring your answer to session 5.
 
