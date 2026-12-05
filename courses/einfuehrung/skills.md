@@ -1,6 +1,8 @@
 # The skills at a glance
 
-Skills are ready-made instructions that guide your coding agent through the steps of a data science project. You installed them in [week 1](week-01-introduction.md). This page lists what each one does and when the course uses it, so you can look it up any time.
+Skills are ready-made instructions that guide your coding agent through the steps of a data science project. You installed them in [week 1](week-01-introduction.md). This page lists what each one does, what you decide at its end and when the course uses it, so you can look it up any time.
+
+**Why several skills and not one?** An agent could run the whole project in one go. The skills stop on purpose at each point where your team should look at the current state and decide: the question, the data decisions, the checks, the experiments, whether a result holds, what you tell your audience. These decisions are yours, and they are where you learn the most. Each skill also leaves a file in your repository, so the next one can start in a fresh session.
 
 **Starting a skill:** type its name into your agent’s chat, for example `/grill-question`. In Codex, write `$` instead of `/` (`$grill-question`).
 
@@ -10,21 +12,21 @@ Skills are ready-made instructions that guide your coding agent through the step
 
 ## The skills you start yourself
 
-| Skill | What it does | In the course |
-|---|---|---|
-| `/ask-ds` | Recommends the skill that fits your situation | any time |
-| `/setup-ds-project` | Sets up a repository once: canvas, glossary, decision log, checks, experiment log | week 1, again in week 3 for the team |
-| `/show-canvas` | Shows your canvas as a page in the browser, with empty blocks and new decisions marked | from week 1, any time |
-| `/grill-question` | Interviews you until the decision, questions, audiences and success criteria are sharp | week 1, week 3 with the team |
-| `/explore-data` | Profiles the data and lists the data decisions you need to make | week 3 |
-| `/to-analysis-plan` | Writes the steps of your analysis, each with a check that shows it worked | week 4 |
-| `/to-experiments` | Splits the plan into experiment cards, starting with an end-to-end baseline | week 5 |
-| `/implement-experiment` | Builds one experiment, checks first, and logs the result | from week 5 |
-| `/review-results` | Reviews a result: is it valid, and does it answer the question? | from week 5 |
-| `/diagnose-surprise` | Finds out why a result is too good, too bad or does not add up | when it happens |
-| `/to-memo` | Writes for an audience: decision memo, README section, presentation storyline | from week 6 |
-| `/tidy-notebooks` | Turns exploratory notebooks into a reproducible pipeline without changing results | week 9 |
-| `/ds-retro` | After a milestone: turns mistakes into checks, glossary entries and rules | week 10 |
+| Skill | What it does | You decide | In the course |
+|---|---|---|---|
+| `/ask-ds` | Recommends the skill that fits your situation | Nothing; it only recommends | any time |
+| `/setup-ds-project` | Sets up a repository once: canvas, glossary, decision log, checks, experiment log | What goes into the project files; you confirm before they are written | week 1, again in week 3 for the team |
+| `/show-canvas` | Shows your canvas as a page in the browser, with empty blocks and new decisions marked | Nothing; it only shows | from week 1, any time |
+| `/grill-question` | Interviews you until the decision, questions, audiences and success criteria are sharp | The decision, the questions, the audiences and what counts as success | week 1, week 3 with the team |
+| `/explore-data` | Profiles the data and lists the data decisions you need to make | Every judgement call on the data: joins, missing values, what to exclude; which facts become checks | week 3 |
+| `/to-analysis-plan` | Writes one plan for the whole project from what you have already decided (your questions, data decisions and features), with no new questions: your hypotheses (for example “warm days sell more rolls”: about the bakery, not about the model, so you can state them before choosing one), what you predict for which row, how you split the data, the baseline and the error measure, and the checkpoints along the pipeline (load, merge, features, split, predictions, scores) | Before any code exists: which hypotheses you test and what result would make you keep or drop each one; when the model is good enough; what each checkpoint must show, for example “the merge keeps the number of rows” or “no training date after the validation start” | week 4 |
+| `/to-experiments` | Turns the plan into experiment cards. Card 1 is the simplest complete pipeline: from the raw data to the baseline to a Kaggle file. Every later card changes exactly one thing (one feature, one data decision, one model or one model setting), so you know what made the difference | Which cards are worth the effort and in which order, for example temperature before Kiel Week, or linear regression before a neural network; and each card's rule, for example “keep the new feature only if the error on the validation data (MAPE) drops by at least one percentage point” | week 5 |
+| `/implement-experiment` | Builds one experiment, checks first, and logs the result | Whether the checks are the right ones; a check changes only with your agreement | from week 5 |
+| `/review-results` | Reviews a result: is it valid, and does it answer the question? | Whether you adopt the result, for example keep the feature or switch to the new model: the verdict is yours | from week 5 |
+| `/diagnose-surprise` | Finds out why a result is too good, too bad or does not add up | Whether the explanation convinces you | when it happens |
+| `/to-memo` | Writes for an audience: decision memo, README section, presentation storyline | What you claim to your audience; nothing is final until you approve it | from week 6 |
+| `/tidy-notebooks` | Turns exploratory notebooks into a reproducible pipeline without changing results | The new structure of the code | week 9 |
+| `/ds-retro` | After a milestone: turns mistakes into checks, glossary entries and rules | Which improvements to apply | week 10 |
 
 ## The skills your agent loads by itself
 
