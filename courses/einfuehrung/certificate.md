@@ -30,7 +30,7 @@ From week 3 you work in a team of three or four. EduHub manages each team projec
 | Prepare deliverables | All authors | Fill in the “My Project” panel. A checklist shows which items are still missing. | 9–10 |
 
 {% hint style="warning" %}
-Join requests are blocked once the submission deadline has passed, so make sure your team is complete on EduHub well before the end of the course.
+The submission deadline is **1 March 2027**. Join requests are blocked once it has passed, so make sure your team is complete on EduHub well before the end of the course.
 {% endhint %}
 
 ### Submitting your project

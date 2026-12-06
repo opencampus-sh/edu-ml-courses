@@ -22,7 +22,7 @@ Prepare an **8 to 10-minute presentation** for the operations manager. Every tea
 * your neural network: the source code that defines it, loss curves for training and validation data, and the MAPE overall and per product group,
 * your “worst fail” and “best improvement”, including mistakes the coding agent made and how you caught them.
 
-### Until the submission deadline you should ...
+### Until the submission deadline (1 March 2027) you should ...
 
 * [x] **Upload your final Kaggle predictions** by 4 pm on the day of the last session.<br>
 * [x] **Complete the READMEs,** add the presentation to the repository, and set the repository to public.<br>
