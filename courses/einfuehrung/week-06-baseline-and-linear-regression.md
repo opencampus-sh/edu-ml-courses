@@ -7,7 +7,7 @@
 ### This week you will ...
 
 * explain why every model needs a baseline, and how the naïve forecast from the videos relates to your lag-free baseline,
-* interpret a linear model and its cost functions (MAE, MSE),
+* interpret a linear model and choose an error measure (MAE, MSE, MAPE),
 * explain a model to a non-technical audience without overstating causal claims.
 
 ### In the session ...
@@ -20,24 +20,32 @@
 
 Join your team's breakout room. The driver shares the screen and syncs first.
 
-* [x] **Is card 1 done?** Check `experiments/LOG.md`. If not, the driver builds card 1 now with `/implement-experiment` (in Codex: `$implement-experiment`), and the linear model moves to the homework.
-* [x] **Form your Kaggle team.** One of you opens the _Team_ tab of the [course competition](https://www.kaggle.com/competitions/bakery-sales-prediction-winter-2026-27), names the team after your EduHub team number (for example “Team 13”) and invites the others, who accept. At most four members; your team has 5 submissions per day.
-* [x] **Submit card 1.** _Submit Prediction_, upload the prediction file card 1 wrote. This is your first score. The public score covers only part of the test year, so it is not the same as your validation MAPE.
+* [x] **Is card 1 done?** Check `experiments/LOG.md`. If not, the driver builds card 1 now with `/implement-experiment` (in Codex: `$implement-experiment`), and the linear model moves to the homework. Your repository's `2_BaselineModel/INSTRUCTIONS.md` may still call a linear regression the baseline: in this course card 1 is your baseline, and every later model goes into `3_Model/`.
+* [x] **Form your Kaggle team.** One of you opens the _Team_ tab of the [course competition](https://www.kaggle.com/competitions/bakery-sales-prediction-winter-2026-27), enters your EduHub team number as the team name (for example “Team 13”) and clicks _Send Invitation_ for each of the others; they must have joined the competition first and accept on their own _Team_ tab under _Received Invitations_. At most four members (Kaggle's page says five; the course rule is four). Your team has 5 submissions per day.
+* [x] **Submit card 1.** _Submit Prediction_, then upload the prediction file card 1 wrote; if you don't know where it is, ask the agent (its card or log entry names it). This is your first score. If Kaggle rejects the file, give the agent Kaggle's message. The public score covers only part of the test year, so it is not the same as your validation MAPE.
 * [x] **Add the linear-model card and build it.** The driver pastes this prompt into the agent:
 
-  > Add one experiment card, in the same place and format as our other cards: a linear regression on product group, weekday and month, plus our features from block 6 of CANVAS.md that are known the evening before. No lagged sales. Decision rule: adopt if the validation MAPE is at least 1 point below card 1 and no product group is more than 2 points worse. Every Kaggle test ID needs a prediction: if a feature has gaps on test days, stop and ask us how to fill them. Link the card from block 9.
+  > Add one experiment card for a linear regression, in the same place and format as our other cards; if we already have a linear-regression card, update that one instead. Variables: product group, weekday, month, temperature and Kiel Week. No lagged sales. The weather in our data is observed; use it as a stand-in for the forecast of the evening before and note that as a limit. Decision rule: adopt if the validation MAPE, on the same validation rows as card 1, is at least 1 point below card 1 and no product group is more than 2 points worse. Every Kaggle test ID needs a prediction: fill missing weather (13 test days have none) with the average of the same calendar month in the training years, and record that in DECISIONS.md. Put the notebook in 3_Model/ and write a Kaggle file for this card, named after it. Link the card from block 9.
 
-  Then run `/implement-experiment` on the new card. Watch the checks go red, then green; look at the validation MAPE per product group next to card 1. At the end the review runs. **Give two verdicts:** for the forecast (adopt or reject, by your decision rule) and for the finding (is the result valid and worth telling the operations manager: accept or drop). Ask the agent to write both into the log entry and `DECISIONS.md`.
-* [x] **Submit the linear model** to Kaggle. The driver commits and syncs; the others sync.
+  Then run `/implement-experiment` on the new card. Watch the checks go red, then green; look at the validation MAPE per product group next to card 1. Many first linear models lose to card 1: that is a result, not a failure. At the end the review runs.
+* [x] **Give two verdicts** and ask the agent to write both into the card's log entry (line _Verdict_) and into `DECISIONS.md`:
+  * **Forecast:** adopted or rejected, by your decision rule.
+  * **Finding:** the review's recommendation: _accept_ (the result is valid and worth telling the operations manager), _redo_ (fix what the review found, then run again) or _drop_.
+  * Add “finding: accepted” to card 1's entry too, so `/to-memo` can use its score.
+* [x] **Submit the linear model** to Kaggle. `/implement-experiment` commits on its own at the end: check the history in _Source Control_, then the driver syncs and the others sync.
+  * **Not finished?** The driver commits what is there and finishes card 2 first, before anyone starts their own card.
 
 ### Until next session you should ...
 
-* [x] **Build two or three more cards, one per person** (at most three per team). Each of you takes one variable or interaction, from block 6 of the canvas or your week 4 feature; write who takes which into `DECISIONS.md`. Sync, add your card with the prompt above (replace the change with yours, for example “add school holidays to the linear model”), build it with `/implement-experiment`, give the two verdicts, then commit and sync right away. If two of you change `experiments/LOG.md` or `CANVAS.md` at the same time and get a conflict, keep both entries.<br>
+* [x] **One card each.** Each of you adds one change to the linear model: the feature you built in week 4, or an interaction such as weekday × product group. Write who takes which into `DECISIONS.md`. Sync, then add your card with the prompt above, changed to “Add one experiment card: card 2 plus <your change>. Decision rule: adopt if the validation MAPE is at least 1 point below the best linear card so far and no product group is more than 2 points worse; also report it next to card 1. Use your own notebook, 3_Model/<your name>-<change>.ipynb, and your own Kaggle file. Put my name into the card's file name.” Build it with `/implement-experiment`, give the two verdicts, then commit and sync right away.<br>
+  Two of you change `experiments/LOG.md`, `CANVAS.md` or `DECISIONS.md` at the same time? In the merge editor choose _Accept Both_. A conflict in a notebook or a CSV file should not happen with your own files; if it does, keep the version from main and ask the agent to run your card again.<br>
   Done when every card has a log entry with both verdicts and is committed.
-* [x] **Decide in one team call** which cards you adopt: compare them with card 1 and with each other, per product group. Record the decision in `DECISIONS.md` and submit your best model so far to Kaggle.
-* [x] **Explain it to the operations manager.** One of you runs `/to-memo` (in Codex: `$to-memo`) and chooses the decision memo. It writes only from results your team has accepted, asks you for the audience and format first and for your sign-off at the end. It drafts about half a page: rewrite it together into **three sentences**: what drives sales, in plain words; how much better than “the usual” your best model is; what the data cannot tell. Associations in past sales are not causes: write “goes with”, not “causes”.<br>
-  Done when the three sentences are in a README section “For the operations manager”, with the validation MAPE of card 1, the linear model and your best card.
-* [x] **Watch the videos** below (≈ 44 minutes): overfitting and regularization, training vs. validation error, and what a single neuron does.
+* [x] **Decide in one team call** which cards you adopt: compare them with card 1 and with each other, per product group. Record the decision in `DECISIONS.md` and submit your single best card to Kaggle (two cards combined are a new card).
+* [x] **Explain it to the operations manager.** One of you runs `/to-memo` (in Codex: `$to-memo`) and chooses the decision memo. It writes only from results your team has accepted, asks you for the audience and format first and for your sign-off at the end. It drafts about half a page: rewrite it together into **three sentences**: what drives sales, in plain words; how much better than “the usual” your best model is; what the data cannot tell. Associations in past sales are not causes: write “goes with”, not “causes”. Put the same three sentences into block 11 of the canvas.<br>
+  Done when the three sentences are in a README section “For the operations manager”, with the validation MAPE of card 1, the linear model and your best card, committed and synced.
+* [x] **Watch the videos** below (≈ 44 minutes): overfitting and regularization, training vs. validation error, and what a single neuron does. The second half of _The problem of overfitting_ uses a classification example (tumour sizes): skim it. The _cost J_ in the videos is the error the model minimises on the training data, for a linear regression the MSE.
+
+Short on time? Your own card and the team call first; the memo is one person's job. Session 7 is on 15 December; on 22 December you meet for project work in your teams.
 
 {% hint style="info" %}
 **Submission deadline on EduHub: 1 March 2027.** Kaggle closes on **19 January 2027 at 16:00**, when the final presentations start. You may add public data (holidays, school holidays, events) if you name each source in your README.

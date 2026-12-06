@@ -31,7 +31,7 @@ In this course you learn to answer real questions with data, working with a codi
 | 3 | [Versioning with Git and Data Preparation (Part 1)](week-03-git-and-data-preparation-1.md) | What drives sales besides the weekday? |
 | 4 | [Versioning with Git (Part 2) and Feature Engineering](week-04-git-2-and-feature-engineering.md) | What do we know the day before? |
 | 5 | [Time Series Analysis and Introduction to Machine Learning](week-05-time-series-and-intro-ml.md) | How would I know whether to trust a forecast? |
-| 6 | [Baseline Models and Linear Regression](week-06-baseline-and-linear-regression.md) | How much better than “same as last week”? |
+| 6 | [Baseline Models and Linear Regression](week-06-baseline-and-linear-regression.md) | How much better than “the usual for this weekday and month”? |
 | 7 | [Overfitting and Model Evaluation](week-07-overfitting-and-evaluation.md) | Leftover bread or sold-out shelves? |
 | 8 | [Neural Networks](week-08-neural-networks.md) | Is a neural network worth it? |
 | 9 | [Missing Values](week-09-missing-values.md) | Where can I rely on the forecast? |
