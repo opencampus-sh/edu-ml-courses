@@ -38,6 +38,10 @@ Join your team's breakout room. The driver shares the screen and syncs first.
 * [x] **Submit the linear model** to Kaggle. `/implement-experiment` commits on its own at the end: check the history in _Source Control_, then the driver syncs and the others sync.
   * **Not finished?** The driver commits what is there and finishes card 2 first, before anyone starts their own card.
 
+**Slides:**
+
+<figure><img src="../../.gitbook/assets/intro-ds-week-06-slides-preview.png" alt="First slide of session 6" width="300"><figcaption><p><a href="../../.gitbook/assets/intro-ds-week-06-slides.pdf">Open the session 6 slides (PDF)</a></p></figcaption></figure>
+
 ### Until next session you should ...
 
 * [x] **One card each.** Each of you adds one change to the linear model: the feature you built in week 4, or an interaction such as weekday × product group. Write who takes which into `DECISIONS.md`. Sync, then add your card with `/to-experiments`: card 2 plus your change, with your own decision rule against the best linear card so far (also report it next to card 1), your own notebook `3_Model/<your name>-<change>.ipynb`, your own Kaggle file, and your name in the card's file name. Build it with `/implement-experiment`, give the two verdicts, then commit and sync right away.<br>
