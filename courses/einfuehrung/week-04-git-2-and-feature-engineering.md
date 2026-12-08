@@ -69,6 +69,8 @@ Everyone works in the team repository on their own laptop.
 | [Feature implementation](https://learn.deeplearning.ai/courses/spec-driven-development-with-coding-agents/lesson/eg5lav/feature-implementation) | Spec-Driven Development course | 1 |
 | [Feature validation](https://learn.deeplearning.ai/courses/spec-driven-development-with-coding-agents/lesson/0kj4sj/feature-validation) | Spec-Driven Development course | 4 |
 
+How the videos' steps translate to your project (spec, plan, tasks, validation): [From spec-driven development to data science](skills.md#from-spec-driven-development-to-data-science).
+
 **What the skill does:** `/to-analysis-plan` turns your canvas into a written plan, `issues/plan-….md`: the steps of your analysis and, for each step, a check that shows it worked (for example: rows after the merge = rows of the sales file).
 
 * [x] **Everyone runs the plan on their own laptop, without committing.** Sync first, then run `/to-analysis-plan` (in Codex: `$to-analysis-plan`). Open questions about the split, the baseline or the metric are expected; note them.

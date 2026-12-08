@@ -201,6 +201,8 @@ The videos build a web app with the same idea you use: decide and write down bef
 
 Do not create the videos’ files in your team repository; the canvas plays their role. And one difference: a software spec says what to build. Your canvas says what the operations manager decides and what you need to trust in the result, because the result itself cannot be specified in advance.
 
+The full mapping, including the plan, the cards and the review (weeks 4–6), is on [The skills at a glance](skills.md#from-spec-driven-development-to-data-science).
+
 </details>
 
 <details>

@@ -38,6 +38,33 @@ You do not start these; the agent reads them when the task needs them. You can n
 | `leakage` | What may be known in advance, splitting time series, preprocessing and the test set | from week 4 |
 | `data-checks` | What a good check is, where checkpoints go, and what to avoid | from week 5 |
 
+## From spec-driven development to data science
+
+The Spec-Driven Development videos (weeks 3 and 4) show the same idea for software: agree in writing what counts as done before the agent builds, then build in small steps and check each against what you agreed. The skills follow that idea for a data science project:
+
+| In the videos (software) | In this course (data science) |
+| --- | --- |
+| **Constitution:** mission, tech stack, roadmap | `CANVAS.md` blocks 1–4 (decision, questions, audiences, success) and the section `/setup-ds-project` writes into `AGENTS.md` |
+| The agent interviews you, with options to choose from | `/grill-question` |
+| **Feature spec:** what to build, the requirements, how you will validate it | The spec part of your analysis plan: your **hypotheses about the bakery** and the **decision rule** for each, what you would accept as an answer |
+| **Technical plan:** how to build it | The rest of the plan: data decisions, what is known in advance, the split, the baseline, the error measure and the checkpoints (`/to-analysis-plan`) |
+| Validation written before the code | **Checks**: automated tests that the pipeline is right, written first by `/implement-experiment` |
+| Task groups | **Experiment cards**, one change each (`/to-experiments`) |
+| Implement with a cleared context (`/clear`) | `/implement-experiment`, one card per fresh session |
+| Human review against the spec | `/review-results` and your two verdicts per card |
+| Fix spec and code together, keep changes small | A new hypothesis goes into the plan before its card; every card changes one thing |
+| The `specs/` folder | `CANVAS.md`, `issues/` (plan and cards), `DECISIONS.md`, `experiments/LOG.md`, `checks/` |
+
+In one sentence: **the canvas and the hypotheses are the spec, the split, baseline and checks are the technical plan, the cards are the tasks, and each card's decision rule is its acceptance criterion.**
+
+Where data science differs:
+
+* **The result is not known in advance.** A software feature is done when it does what the spec says. A card can be built correctly and still be rejected, because the model did not beat card 1. Your plan fixes how you will judge a result, not what the result will be; “it did not help” is a valid finding.
+* **Hypotheses instead of features.** You write down what you expect about the bakery (“warm days sell more rolls”), not functions to build.
+* **The plan grows with what you learn.** A new hypothesis goes back into the plan, with its decision rule, before you run its card. In software a changed spec is the exception; here it is expected.
+* **The data is part of what you check.** Checks guard the data and the split (no leakage), not only the code.
+* **No branches.** The videos build each feature on its own branch. In this course each card has its own notebook and is committed and synced when it is done.
+
 ## Read what a skill does
 
 Every skill is a plain text file, `SKILL.md`. Open the [skills folder](https://github.com/steffen74/agentic-data-science/tree/main/skills/core) and click a skill to see exactly what it tells your agent, for example [`grill-question/SKILL.md`](https://github.com/steffen74/agentic-data-science/blob/main/skills/core/grill-question/SKILL.md). [Learn it in seven lessons](https://github.com/steffen74/agentic-data-science/blob/main/docs/lessons.md) walks through them step by step.
