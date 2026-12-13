@@ -24,11 +24,9 @@
 
 | Lesson / material | Source | Min |
 | --- | --- | --- |
-| [Dropout layers](https://www.youtube.com/watch?v=ARq74QuavAo) | YouTube (Deep Learning Specialization) | 7 |
-| [Bias/variance and neural networks](https://learn.deeplearning.ai/specializations/machine-learning/lesson/svfir/bias-variance-and-neural-networks) | Advanced Learning Algorithms, W3 | 10 |
 | [Error analysis](https://learn.deeplearning.ai/specializations/machine-learning/lesson/hvdzc/error-analysis) | Advanced Learning Algorithms, W3 | 8 |
 | [Dealing with Missing Data in Python](https://campus.datacamp.com/courses/dealing-with-missing-data-in-python/), chapter 1 (interactive) | DataCamp | 60 |
-| **Total** | | **85** |
+| **Total** | | **68** |
 
 {% hint style="info" %}
 **Deliverable for the data team:** a short comparison table in your README: baseline, linear model and neural network, with the MAPE overall and per product group.
@@ -41,4 +39,4 @@
 * TensorFlow Developer, C4 W4: [Train and tune the model](https://learn.deeplearning.ai/specializations/tensorflow-developer-professional-certificate/lesson/dewpnec/train-and-tune-the-model) (3 min): window size, a split with too little training data, tuning by validation MAE.
 * Advanced Learning Algorithms, W3: Evaluating a model (10 min), Model selection and training/cross validation/test sets (13 min), Learning curves (11 min).
 
-**Estimated workload:** about 13.4 hours (session 1.75 h, videos and exercises 1.6 h, tasks 10 h)
+**Estimated workload:** about 13.1 hours (session 1.75 h, videos and exercises 1.3 h, tasks 10 h)

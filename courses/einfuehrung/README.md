@@ -32,7 +32,7 @@ In this course you learn to answer real questions with data, working with a codi
 | 4 | [Versioning with Git (Part 2) and Feature Engineering](week-04-git-2-and-feature-engineering.md) | What do we know the day before? |
 | 5 | [Time Series Analysis and Introduction to Machine Learning](week-05-time-series-and-intro-ml.md) | How would I know whether to trust a forecast? |
 | 6 | [Baseline Models and Linear Regression](week-06-baseline-and-linear-regression.md) | How much better than “the usual for this weekday and month”? |
-| 7 | [Overfitting and Model Evaluation](week-07-overfitting-and-evaluation.md) | Leftover bread or sold-out shelves? |
+| 7 | [Neural Networks and Overfitting](week-07-overfitting-and-evaluation.md) | Can a network beat “the usual”? |
 | 8 | [Neural Networks](week-08-neural-networks.md) | Is a neural network worth it? |
 | 9 | [Missing Values](week-09-missing-values.md) | Where can I rely on the forecast? |
 | 10 | [Project Presentation](week-10-presentation.md) | What should I do differently on Monday? |

@@ -17,7 +17,7 @@
   * [Week 4 - Versioning with Git (Part 2) and Feature Engineering](courses/einfuehrung/week-04-git-2-and-feature-engineering.md)
   * [Week 5 - Time Series Analysis and Introduction to Machine Learning](courses/einfuehrung/week-05-time-series-and-intro-ml.md)
   * [Week 6 - Baseline Models and Linear Regression](courses/einfuehrung/week-06-baseline-and-linear-regression.md)
-  * [Week 7 - Overfitting and Model Evaluation](courses/einfuehrung/week-07-overfitting-and-evaluation.md)
+  * [Week 7 - Neural Networks and Overfitting](courses/einfuehrung/week-07-overfitting-and-evaluation.md)
   * [Week 8 - Neural Networks](courses/einfuehrung/week-08-neural-networks.md)
   * [Week 9 - Missing Values](courses/einfuehrung/week-09-missing-values.md)
   * [Week 10 - Project Presentation](courses/einfuehrung/week-10-presentation.md)
