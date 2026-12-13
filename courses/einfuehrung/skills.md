@@ -43,6 +43,8 @@ You do not start these; the agent reads them when the task needs them. You can n
 | `audience` | Writing for decision-makers: action titles, answer first, limits in plain words | from week 2 |
 | `leakage` | What may be known in advance, splitting time series, preprocessing and the test set | from week 4 |
 | `data-checks` | What a good check is, where checkpoints go, and what to avoid | from week 5 |
+| `debug-training` | Checks a neural network step by step before you trust or tune it: fixed seed, a batch of inputs next to labels, starting loss, the number to beat, overfitting a few rows | from week 7 |
+| `training-protocol` | Fair comparisons of training runs: several seeds, a compute budget, one setting at a time, every run recorded | from week 7 |
 
 ## From spec-driven development to data science
 
@@ -73,7 +75,7 @@ Where data science differs:
 
 ## Read what a skill does
 
-Every skill is a plain text file, `SKILL.md`. Open the [skills folder](https://github.com/steffen74/agentic-data-science/tree/main/skills/core) and click a skill to see exactly what it tells your agent, for example [`grill-question/SKILL.md`](https://github.com/steffen74/agentic-data-science/blob/main/skills/core/grill-question/SKILL.md). [Learn it in seven lessons](https://github.com/steffen74/agentic-data-science/blob/main/docs/lessons.md) walks through them step by step.
+Every skill is a plain text file, `SKILL.md`. Open the [skills folder](https://github.com/steffen74/agentic-data-science/tree/main/skills/core) (the two neural-network skills are in [`skills/deep-learning`](https://github.com/steffen74/agentic-data-science/tree/main/skills/deep-learning)) and click a skill to see exactly what it tells your agent, for example [`grill-question/SKILL.md`](https://github.com/steffen74/agentic-data-science/blob/main/skills/core/grill-question/SKILL.md). [Learn it in seven lessons](https://github.com/steffen74/agentic-data-science/blob/main/docs/lessons.md) walks through them step by step.
 
 ## When a skill does not work
 
