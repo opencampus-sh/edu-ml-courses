@@ -10,6 +10,12 @@ Skills are ready-made instructions that guide your coding agent through the step
 **Not sure which skill comes next? Run `/ask-ds`** (`$ask-ds` in Codex). It reads your team’s canvas and recommends one skill, with one sentence on why. It works at any point of the project.
 {% endhint %}
 
+## How the skills work together
+
+![The skills as one process: frame the project (weeks 1–4), then the experiment loop (weeks 5–8) with two ways round: the next card, or back to the plan for a new hypothesis or new data. Telling and finishing runs alongside from week 6.](../../.gitbook/assets/intro-ds-skill-process.png)
+
+You frame the project once (weeks 1–4), then go round the experiment loop: each card is one thing to try, built and judged against card 1. After a card, either write the next one or, for a new hypothesis or new data, go back to the plan first. From week 6, `/to-memo` turns accepted results into a memo; `/tidy-notebooks` and `/ds-retro` finish the project. The slide is from [session 6](week-06-baseline-and-linear-regression.md).
+
 ## The skills you start yourself
 
 | Skill | What it does | You decide | In the course |
