@@ -43,7 +43,7 @@ You do not start these; the agent reads them when the task needs them. You can n
 | `audience` | Writing for decision-makers: action titles, answer first, limits in plain words | from week 2 |
 | `leakage` | What may be known in advance, splitting time series, preprocessing and the test set | from week 4 |
 | `data-checks` | What a good check is, where checkpoints go, and what to avoid | from week 5 |
-| `debug-training` | Checks a neural network step by step before you trust or tune it: fixed seed, a batch of inputs next to labels, starting loss, the number to beat, overfitting a few rows | from week 7 |
+| `debug-training` | Checks a neural network step by step before you trust or tune it: fixed seed, a batch of inputs next to labels, starting loss, the number to beat, overfitting one batch | from week 7 |
 | `training-protocol` | Fair comparisons of training runs: several seeds, a compute budget, one setting at a time, every run recorded | from week 7 |
 
 ## From spec-driven development to data science

@@ -33,12 +33,12 @@ Join your team's breakout room. The driver shares the screen and syncs first.
   * **What is your decision rule?** Against your best card so far, on the same validation rows as card 1, overall and per product group. A network gives slightly different results with each start (each *seed*), so train with three seeds and compare the means: it counts as better only if the difference is larger than the spread between the seeds.
   * **What is your compute budget, and how will you search?** How many training runs each of you allows yourself, for example 15. A run is one training of the network from start to stop: debug steps and seed repeats count. Search one setting at a time, with a few values (the learning rate in steps of ten: 0.01, 0.001, 0.0001). Write both on the card; `/to-experiments` asks for them.
   * **Who owns which lever?** One per member, recorded in `DECISIONS.md`. Take them in this order, most important first:
-    1. _learning rate, batch size and epochs_,
-    2. _size_ (layers, neurons),
-    3. _regularisation_ (dropout, L2, early stopping; start with `Dropout(0.2)` or an L2 factor of 0.001),
-    4. _inputs_ (which features go in, and how they are normalised).
+    1. _inputs_ (which features go in, and how they are normalised),
+    2. _learning rate, batch size and epochs_,
+    3. _size_ (layers, neurons),
+    4. _regularisation_ (dropout, L2, early stopping; start with `Dropout(0.2)` or an L2 factor of 0.001).
 
-    Two of you: two levers each (1 and 3, 2 and 4). Three: levers 1 to 3. Four: all four.
+    Two of you: two levers each (1 and 3, 2 and 4). Three: levers 1, 2 and 4. Four: all four.
   * **Where does it go?** A notebook in `3_Model/`, a Kaggle file for this card, the card linked from block 9 of your canvas.
 
   If the agent stops or asks something you cannot answer, discuss it as a team before you reply; ask us when you are stuck.
@@ -48,7 +48,7 @@ Join your team's breakout room. The driver shares the screen and syncs first.
   Before tuning anything, run the debug-training sequence step by step and show me the evidence for each step.
   ```
 
-  The agent fixes the seed, shows a batch of inputs next to their labels, checks the starting loss, names the number to beat (card 1) and tries to overfit a few rows. Then it trains and shows the training and validation loss over the epochs.
+  The agent fixes the seed, shows a batch of inputs next to their labels, checks the starting loss, names the number to beat (card 1) and tries to overfit one batch (32 rows) on purpose. Then it trains and shows the training and validation loss over the epochs.
 * [x] **Commit and sync.** `/implement-experiment` commits on its own; the driver syncs, the others sync. **Not finished?** The driver commits what is there; you finish the card together on 22 December.
 
 **Slides:** the session 7 slides follow here after the session.
