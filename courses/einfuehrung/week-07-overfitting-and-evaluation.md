@@ -45,7 +45,9 @@ Join your team's breakout room. The driver shares the screen and syncs first.
 * [x] **Start building it.** The driver runs `/implement-experiment` on the new card. Before it trains anything, the agent runs the `debug-training` checks step by step and shows you the evidence for each: it fixes the seed, shows a batch of inputs next to their labels, checks the starting loss, names the number to beat (card 1) and tries to overfit one batch (32 rows) on purpose. Then it trains and shows the training and validation loss over the epochs.
 * [x] **Commit and sync.** `/implement-experiment` commits on its own; the driver syncs, the others sync. **Not finished?** The driver commits what is there; you finish the card together on 22 December.
 
-**Slides:** the session 7 slides follow here after the session.
+**Slides:**
+
+<figure><img src="../../.gitbook/assets/intro-ds-week-07-slides-preview.png" alt="First slide of session 7" width="300"><figcaption><p><a href="../../.gitbook/assets/intro-ds-week-07-slides.pdf">Open the session 7 slides (PDF)</a></p></figcaption></figure>
 
 ### Until next session you should ...
 
